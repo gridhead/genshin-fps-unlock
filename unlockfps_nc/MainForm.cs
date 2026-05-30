@@ -171,7 +171,7 @@ namespace unlockfps_nc
                         FileName = remoteVersion.Url,
                         UseShellExecute = true
                     };
-                    Process.Start(psi);
+                    Process.Start(psi)?.Dispose();
                 }
                 else {
                     _config.LastVersionNotify = utcNow.ToUnixTimeSeconds();

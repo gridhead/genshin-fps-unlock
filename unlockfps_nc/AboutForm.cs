@@ -36,7 +36,7 @@ namespace unlockfps_nc
                 UseShellExecute = true
             };
 
-            Process.Start(psi);
+            Process.Start(psi)?.Dispose();
         }
 
         private string GetVersionText(int versionNumber)
